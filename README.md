@@ -244,7 +244,6 @@ introduces (what legitimate functionality might break).]
 ## 8. References
 
 - [Tool docs, Microsoft docs, original research the attack is based on]
-```
 
 ---
 
